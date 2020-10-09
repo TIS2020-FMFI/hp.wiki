@@ -7,8 +7,8 @@ Stretnutie:
 * Urobit dokument na katalog poziadaviek
 * Rozdelit dokument na casti a kazdy bude mat nejake casy
 * uz by sme mali vediet, co mame robit
-* treba dat manuali do priecinka na githube a tiez aj manuali / prilohy - Jakub Zak
-* vypacit zo zadavatela vsetky detaily
+* treba dat manuali do priecinka na githube a tiez aj manuali / prilohy - Jan Pastorek
+* co sa spravi, ak nieco sa spravi
 * z excelu vytiahnut poziadavky a predlozit zadavatelovi - Jan Pastorek
 * co sa spravi, ak nieco sa spravi
 * appka otvori port, cez ktory sa komunikuje so zariadenim, nakonfig zariadenie, nakonfig protokoly.
