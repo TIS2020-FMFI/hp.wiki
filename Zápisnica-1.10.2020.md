@@ -1,7 +1,11 @@
 Zápisnica
 1.10.2020 - Stretnutie so zadávateľom Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, Ján Pastorek
 
-Plánovaná agenda: 0.0 Naplánovať si otázky 0.1 naplánovať si budúcu komunikáciu počas COVID 0.2 pred stretnutím si prezrieť to, čo bolo k nášmu projektu
+Plánovaná agenda: 
+
+1. Naplánovať si otázky 
+2. naplánovať si budúcu komunikáciu počas COVID 
+3. pred stretnutím si prezrieť to, čo bolo k nášmu projektu
 
 Zistiť predstavu zadávateľa - v podstate máme urobiť program na spracovanie dát zo zariadenia s funkciami, ktoré má aj program http://www.rxcontrol.org/HP4192/index.html , program má byť rýchly a má vyzerať lepšie, mal by tiež obsahovať
 Aké funkcie tam chce mať? - funkcie aké má aj program http://www.rxcontrol.org/HP4192/index.html a tiež by mal ešte pred spracovaním dát vedieť sa nakalibrovať
