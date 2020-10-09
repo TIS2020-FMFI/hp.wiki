@@ -12,7 +12,7 @@ Stretnutie 9.10.2020:  Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, J
 * z excelu vytiahnut poziadavky a predlozit zadavatelovi - Jan Pastorek
 * co sa spravi, ak nieco sa spravi
 * appka otvori port, cez ktory sa komunikuje so zariadenim, nakonfig zariadenie, nakonfig protokoly.
-* v com to chceme programovat? Java / Python
+* v com to chceme programovat? Java / Python - moznosti ake su - Jakub Zak
 
 Do buduceho stretnutia:
 * z excelu vytiahnut poziadavky a predlozit zadavatelovi - Jan Pastorek
