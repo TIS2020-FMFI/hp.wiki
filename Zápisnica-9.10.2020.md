@@ -19,5 +19,6 @@ Do buduceho stretnutia:
 * treba dat manuali do priecinka na githube a tiez aj manuali / prilohy - Jan Pastorek
 * Urobit prepis zo stretnutia so zadavatelom, zameriat sa na poziadavky smerovane pre pouzivatela - Richard Nagy
 * Prezrieť si manuály a materiály, ktoré nám má poslať zadávateľ - Vsetci
+* v com to chceme programovat? Java / Python - moznosti ake su - Jakub Zak
 
 
