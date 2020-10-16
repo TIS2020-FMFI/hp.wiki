@@ -1,5 +1,5 @@
 
-Stretnutie 9.10.2020: Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, Ján Pastorek
+Stretnutie 16.10.2020: Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, Ján Pastorek
 
 Dalo by sa zaobalit to, co uz je a iba to zavolat ako kniznicu v pythone.
 Uz sa posuvame na pracu na **navrhu**, teda
