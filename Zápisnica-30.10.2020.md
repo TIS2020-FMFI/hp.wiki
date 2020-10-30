@@ -22,10 +22,10 @@ Agenda:
 3. Plan na buduce stretnutie:
 Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky. 
 
-Zapis zo stretnutia: k agendovym bodom detaily
+4. Zapis zo stretnutia: k agendovym bodom detaily
 
-Zhodnotenie uloh sme si urobili.
+* Zhodnotenie uloh sme si urobili. Myslim si, ze sa vsetci snazime vramci moznosti.
 
-Ad. 2. Sme momentalne pomalsi oproti ostatnym timom. Je treba dorobit katalog a odoslat ho. Niektore veci sme nechapali stale, ale zistili sme, ze vlastne nemusime im az tak do hlbky pochopit, kedze mi mame hlavne spristupnit tie sluzby.
+* Ad. 2. Sme momentalne pomalsi oproti ostatnym timom. Je treba dorobit katalog a odoslat ho. Niektore veci sme nechapali stale, ale zistili sme, ze vlastne nemusime im az tak do hlbky pochopit, kedze mi mame hlavne spristupnit tie sluzby.
 
 
