@@ -9,6 +9,7 @@ Na stretnuti s profesorom:
 Sme zhodnocovali nasu pracu za uplynuly tyzden, tiez sme komunikovlai o tom, ze by nam pan profesor vyrobil konzolovu pristupovu aplikaciu k sluzbam aplikacie.
 
 Agenda:
+
 1.Zhodnotenie : Robili sme hlavne na katalogu poziadaviek, kde sme este po jednom stretnuti so zadavatelom sa snazili doformulovat detaily a nejasnosti. Tiez kazdy pracoval este na pridelenej ulohe z navrhu.
 
 2.Rozdelenie uloh do dalsieho tyzdna: 
@@ -22,6 +23,7 @@ Agenda:
 Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky. 
 
 Zapis zo stretnutia: k agendovym bodom detaily
+
 Zhodnotenie uloh sme si urobili.
 
 Ad. 2. Sme momentalne pomalsi oproti ostatnym timom. Je treba dorobit katalog a odoslat ho. Niektore veci sme nechapali stale, ale zistili sme, ze vlastne nemusime im az tak do hlbky pochopit, kedze mi mame hlavne spristupnit tie sluzby.
