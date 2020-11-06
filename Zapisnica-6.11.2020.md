@@ -9,6 +9,7 @@ Diskutovat o konzolovej appke s panom Petrovicom
 Agenda:
 
 1.Zhodnotenie : 
+
 2.Rozdelenie uloh do dalsieho tyzdna:
 
 Zapis zo stretnutia: k agendovym bodom detaily
