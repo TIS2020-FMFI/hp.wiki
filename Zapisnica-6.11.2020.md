@@ -2,9 +2,11 @@ Stretnutie 6.11.2020: Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, J�
 
 Plan na stretnutie:
 
-Zhodnotit pracu - Diagramy, GUI, Interfaces
-naplanovat pracu na dalsi tyzden a rozdelit ulohy
-Diskutovat o konzolovej appke s panom Petrovicom
+* Zhodnotit pracu - Diagramy, GUI, Interfaces
+
+* naplanovat pracu na dalsi tyzden a rozdelit ulohy
+
+* Diskutovat o konzolovej appke s panom Petrovicom
 
 Agenda:
 
