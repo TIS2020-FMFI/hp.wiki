@@ -19,10 +19,10 @@ GUI - niektore veci sme okomentovali, ci musia bzt tak ako ich spravil, napr. GP
 
 
 2.Rozdelenie uloh do dalsieho tyzdna:
-Jan - UML Component diagram
-Jakub - UML Class Diagram + GUI
-Richard - pokracuje v interfacoch
-Maria - spravi strukturu dokumentu pre navrh a tiez upravi UML state podla pripomienok
+* Jan - UML Component diagram
+* Jakub - UML Class Diagram + GUI
+* Richard - pokracuje v interfacoch
+* Maria - spravi strukturu dokumentu pre navrh a tiez upravi UML state podla pripomienok
 
 3. Plan na buduce stretnutie: Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky.
 
