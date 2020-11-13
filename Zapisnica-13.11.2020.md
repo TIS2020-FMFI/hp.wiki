@@ -2,20 +2,33 @@ Stretnutie 13.11.2020: Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, J
 
 Plan na stretnutie:
 
-Zhodnotit pracu - Diagramy, GUI, Interfaces, Datovy model, Katalog
+* Zhodnotit pracu - Diagramy, GUI, Interfaces, Datovy model
 
-naplanovat pracu na dalsi tyzden a rozdelit ulohy
+* naplanovat pracu na dalsi tyzden a rozdelit ulohy
 
-Diskutovat o konzolovej appke s panom Petrovicom
+* Diskutovat o konzolovej appke s panom Petrovicom
 
-Agenda:
+Zapis zo stretnutia:
 
-1.Zhodnotenie :
+1. Zhodnotenie : pekne, tento tyzden kazdy nieco zrobil.
 
-2.Rozdelenie uloh do dalsieho tyzdna: 
+* Komponent diagram treba doupravit podla pripomienok, ktoreje pocut vo videu.
 
-Plan na buduce stretnutie: Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky.
+* Interface - je treba nakopirovat prikazy z manualu
 
-Zapis zo stretnutia: k agendovym bodom detaily
+* STate diagram bol zhodnoteny panom Petrovicom, treba doupravit detaily
+
+
+2. Rozdelenie uloh do dalsieho tyzdna:
+
+* Jan - UML Component diagram
+
+* Jakub - UML Class Diagram + GUI
+
+* Richard - pokracuje v interfacoch
+
+* Maria - spravi strukturu dokumentu pre navrh a tiez upravi UML state podla pripomienok
+
+3. Plan na buduce stretnutie: Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky.
 
 Zhodnotenie uloh sme si urobili.
