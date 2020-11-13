@@ -8,15 +8,15 @@ Plan na stretnutie:
 
 Zapis zo stretnutia:
 
-1.Zhodnotenie : 
-pekne, tento tyzden kazdy nieco zrobil.
-datovy model, dozistit ako s tou kalibraciou, ci sa to uklada k tomu suboru.
-STate diagram bol zhodnoteny panom Petrovicom
-SPolu sme presli Interface a tiez to bolo zrozumitelne. 
+1. Zhodnotenie : 
+pekne, tento tyzden kazdy nieco zrobil.<br>
+datovy model, dozistit ako s tou kalibraciou, ci sa to uklada k tomu suboru.<br>
+STate diagram bol zhodnoteny panom Petrovicom<br>
+SPolu sme presli Interface a tiez to bolo zrozumitelne. <br>
 GUI - niektore veci sme okomentovali, ci musia bzt tak ako ich spravil, napr. GPIB connection, ci chce na to robit dalsie okno, inac je to dobre a uvidime co povie zadavatel
 
 
-2.Rozdelenie uloh do dalsieho tyzdna:
+2. Rozdelenie uloh do dalsieho tyzdna:
 * Jan - UML Component diagram
 * Jakub - UML Class Diagram + GUI
 * Richard - pokracuje v interfacoch
