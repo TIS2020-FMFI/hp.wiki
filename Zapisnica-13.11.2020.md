@@ -31,4 +31,4 @@ Zapis zo stretnutia:
 
 3. Plan na buduce stretnutie: Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky.
 
-Zhodnotenie uloh sme si urobili.
+Zhodnotenie uloh sme si urobili. Videli sme aj API, ktoré urobil pan Petrovic, ako sa s nim da pracovat, viď video na MS teams
