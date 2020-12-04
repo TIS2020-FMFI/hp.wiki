@@ -2,7 +2,7 @@ Stretnutie 27.11.2020: Prítomní: Jakub Žák, Richard Nagy, Mariia Pikuleva, J
 
 Plan na stretnutie:
 
-* Zhodnotit pracu - Diagramy, GUI, Interfaces, Datovy model
+* Zhodnotit pracu
 
 * naplanovat pracu na dalsi tyzden a rozdelit ulohy
 
