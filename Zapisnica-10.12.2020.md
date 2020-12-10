@@ -10,16 +10,17 @@ Plan na stretnutie:
 
 Zapis zo stretnutia:
 
-1. Zhodnotenie : 
+1. Zhodnotenie : Rozpravali sme o komponentnom diagrame, ktory je teraz prioritou pre dalsiu implementaciu. Rozdelili sme si ulohy do noveho tyzdna. Kratko sme diskutovlai o implementacii - respektive, ze si buduci tyzden asi rozpiseme jednotlive funkcie, ktore budeme implementovat, zhodnotime zavislosti a zacneme budovat od spodu + testovat. 
 
 2. Rozdelenie uloh do dalsieho tyzdna:
 
-* Jakub - 
+* Jakub - UML Class Diagram + komentare ku GUI a Class diagramu, rozvrhnut implementaciu, 
 
-* Jan - 
+* Jan - Doupravit format suborov v navrhu, Java Graphing library JFreeChart implementacia
 
-*  Maria - 
+* Maria - dotiahnut komunikaciu so zadavatelom, implementacia
 
-* Richard - 
+* Richard - dotiahnut interfacy, tie prikazy treba zistit, ze ktore budeme pouzivat, aby sme to mohli nakodit, implementacia
  
 3. Plan na buduce stretnutie: Rozdelene ulohy si navzajom okomentovat. Ukazat vysledky.
+
